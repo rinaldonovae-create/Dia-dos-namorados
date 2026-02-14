@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Dia dos Namorados ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    overflow:hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+    background: linear-gradient(to bottom, #ffdde1cc, #ee9ca7cc);
+    position:relative;
+}
+
+/* FUNDO DE FOTOS */
+.background-slider{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:200%;
+    height:100%;
+    display:flex;
+    animation: scroll 40s linear infinite;
+    z-index:-2;
+}
+
+.background-slider img{
+    width:20%;
+    height:100%;
+    object-fit:cover;
+    opacity:0.25;
+}
+
+@keyframes scroll{
+    from{ transform:translateX(0);}
+    to{ transform:translateX(-50%);}
+}
+
+/* Corações espalhados */
+.heart{
+    position:absolute;
+    width:40px;
+    height:40px;
+    background: pink;
+    transform: rotate(-45deg);
+    animation: appear 4s ease forwards;
+    opacity:0;
+}
+
+.heart:before,
+.heart:after{
+    content:"";
+    position:absolute;
+    width:40px;
+    height:40px;
+    background: pink;
+    border-radius:50%;
+}
+
+.heart:before{
+    top:-20px;
+    left:0;
+}
+.heart:after{
+    left:20px;
+    top:0;
+}
+
+/* Animação aparecer + pulsar + sumir */
+@keyframes appear{
+    0%{
+        opacity:0;
+        transform: rotate(-45deg) scale(0.5);
+    }
+    25%{
+        opacity:1;
+        transform: rotate(-45deg) scale(1.2);
+    }
+    50%{
+        transform: rotate(-45deg) scale(1);
+    }
+    100%{
+        opacity:0;
+        transform: rotate(-45deg) scale(0.8);
+    }
+}
+
+
+/* Conteúdo central */
+.content{
+    position:relative;
+    margin-top:150px;
+    color:white;
+    z-index:1;
+}
+
+button{
+    padding:12px 25px;
+    font-size:16px;
+    border:none;
+    border-radius:25px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1e4d;
+}
+
+.hidden-text{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 1s ease;
+    margin-top:15px;
+}
+.hidden-text.show{
+    max-height:200px;
+}
+
+.hidden-text{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 1s ease;
+    margin-top:15px;
+    color:white;
+}
+
+.hidden-text.show{
+    max-height:600px;
+}
+
+
+
+/* Polaroid que aparece */
+.polaroid-reveal{
+    background:white;
+    padding:10px;
+    width:200px;
+    margin:20px auto;
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+    transform:rotate(-5deg);
+    opacity:0;
+    transform: translateY(30px) rotate(-5deg);
+    transition:0.8s ease;
+}
+
+.hidden-text.show .polaroid-reveal{
+    opacity:1;
+    transform: translateY(0) rotate(-5deg);
+}
+
+.polaroid-reveal img{
+    width:100%;
+}
+
+.polaroid-reveal span{
+    display:block;
+    margin-top:5px;
+    font-weight:bold;
+    color:black;
+}
+
+/* Figurinha */
+.sticker{
+    font-size:40px;
+    margin-top:10px;
+    opacity:0;
+    transform: scale(0.5);
+    transition:0.6s ease;
+}
+
+.hidden-text.show .sticker{
+    opacity:1;
+    transform: scale(1);
+}
+
+
+/* Flores */
+.flower{
+    position:fixed;
+    top:-50px;
+    font-size:24px;
+    animation:fall linear forwards;
+}
+
+/* figurinha */
+.sticker{
+    margin-top:15px;
+    opacity:0;
+    transform: scale(0.5);
+    transition:0.6s ease;
+}
+
+.hidden-text.show .sticker{
+    opacity:1;
+    transform: scale(1);
+}
+
+.sticker img{
+    width:130px;
+    border-radius:10px;
+}
+
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- FUNDO DE FOTOS -->
+<div class="background-slider">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/628455153_2112885432831194_2785210740177500347_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&ccb=1-7&_nc_sid=9f807c&_nc_ohc=pyVUrvxXCnEQ7kNvwF6XlVi&_nc_oc=AdmVFT-KB-mEuWSsxoe5NZFQCpTND9tGjAd5vpdRKPIErqDZjEIPbI5upO8kPKi74ILIkWl5CAc3nOGVY9vIs_z1&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gFZAWM-qd72M6Roz_IaWsjTv2rb_FZewTkDR4k_nvyh2A&oe=69B868A8">
+    <img src="https://scontent.xx.fbcdn.net/v/t15.3394-10/636735905_26259469140354741_8695511761307690515_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=108&ccb=1-7&_nc_sid=56d81d&efg=eyJxZV9ncm91cHMiOlsiaWdkX21lc3Nlbmdlcl92aWRlb190aHVtYm5haWwiXX0%3D&_nc_ohc=uaaQYHx6fvMQ7kNvwFQBk7P&_nc_oc=AdkJSrliJzeqVMhNS-TyFTrZC0KYEvnNFTgucbHpaIu06rgUaVrbdCjJICW3JOhYeHmOnlIkbsz4fxrW9qy0XKZG&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=6DHTWO8xu0cfxYtnnlTjLg&oh=03_Q7cD4gGMcOfsK0PDkQVClbDCeYi87V17XnnvBW3WCND9tt0Wog&oe=6996C1FE">
+    <img src="https://scontent.xx.fbcdn.net/v/t15.3394-10/636850580_26276460811990344_8849157617546706336_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&ccb=1-7&_nc_sid=56d81d&efg=eyJxZV9ncm91cHMiOlsiaWdkX21lc3Nlbmdlcl92aWRlb190aHVtYm5haWwiXX0%3D&_nc_ohc=-KafRBeAZjsQ7kNvwEO8ec6&_nc_oc=AdkRlr6PnKfPMyRWJVnToB4d6YtGjAmDoAxjPDJoszUUzgx9DetbcuBKLHiQtIKtvDur9yZHGOex36JPO_1SZIOW&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=6DHTWO8xu0cfxYtnnlTjLg&oh=03_Q7cD4gHbTr8Yv_cqpaAtXZlsAGAPp1cnuNB0UzWBW2FhqWhS0g&oe=6996AA2B">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/627478668_1389840712390456_787174865608180158_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&ccb=1-7&_nc_sid=9f807c&_nc_ohc=quA30tVpklQQ7kNvwEFOcwY&_nc_oc=Admt1GkLGgVwEI2e2nSUafUGjqMksvrWZ105MFiSbzw8c2WOYi7DbKKaIxR3DzmOTmx7rW9P2wfOPT2Tk7GG7MKY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gEIRWffo-pVi3K_rDT1PBSwQE9V6kddnZ8AFnwFQEU_CA&oe=69B83F3D">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/632940715_904075632422131_8819645023569910452_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_ohc=9ZUvGM1-bNsQ7kNvwHQArmI&_nc_oc=Adk8qEk9ImsuWW3rUmlr0C3PGywwoS7qT0wVbRpW3jznJQefBFSC70n88oTfw47rL3ZKzBFLcsG11uP93MnlxwGK&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gF-iZI5qR6ZsIOrtMjps1wo8cwXW8e443IhGJBroalaQg&oe=69B84206">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/627353498_882059717970857_2927167657173815758_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_ohc=BAOhT3TpT0cQ7kNvwFePL_I&_nc_oc=Adm2DzL-k_jSAEFknbPYHEGrlZ7SyRjJIYpmRYrGB8rHmUqniv_EPK57qGbSpmV1idzCeSUnY8KrOM9iVRc-Drds&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gHKbeYNOzFGYxc7NPkwWa37O6E482eMiLjc3NfGLjaTqw&oe=69B85C0E">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/627641383_2020702491854168_472943137880647630_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&ccb=1-7&_nc_sid=9f807c&_nc_ohc=w39LXEV8Dt0Q7kNvwGonkBW&_nc_oc=AdkBxgNXZ8KiKb5cGv9Pynej6ojhqokNnaNatXDspm5-VmkWh6-ru25MjXfAP9pwXPJaiFdO40hTytWoGt_DP_P6&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gH3yrPa3Tk-a1B5xGlQSYJ2B0qIn88-MKE45loVRarhjA&oe=69B84F86">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/633062777_1391692285481209_2306084958204035915_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&ccb=1-7&_nc_sid=9f807c&_nc_ohc=XSmwAqlPvUMQ7kNvwEmwgMv&_nc_oc=AdmZyQz-uG_cRd-17csKnwuJ4X5JP3BfF-fEjVIKGKa1IofByh13zTPUJTrs3GdbN3jfL7fSXjPrHfG2X3zyLKjM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gHBRVRbP70w-EkpBpFQnABSrkNgYqiktvgf5BQHGLimpQ&oe=69B83C2D">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/628413233_3821522228149688_8753371067113738997_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&ccb=1-7&_nc_sid=9f807c&_nc_ohc=vi_xmEW53ykQ7kNvwHgUUOZ&_nc_oc=AdmhVCfy8TnttmrjH0RttH1UXS--yeVDOolpcaJAxy-wJ4ys16Qdvvv4TKhuB3C-4JJ8JvJklRBeFBYzbsw3Ptyl&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gHIoH5j7u8MbAtXyE4jyXXqpcBfxsU1Ga4l9CQxzggzUQ&oe=69B84CA7">
+    <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/630845065_903948825956367_1890939657109550951_n.png?_nc_cat=100&ccb=1-7&_nc_sid=9f807c&_nc_ohc=I-Zbge3_P5AQ7kNvwH6EVkG&_nc_oc=AdlEUVW3hlEAtOAYSamH7cvm7A26LAWGhMqeCJ3FGnUvmFLCQsQWUW18Ak4gv_jVM2TGdkLkVwQoBOYC6gNPC4FT&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gGV2QKm8AzBwL34W-FJ8kZNI6byuikrlGue62WPxmS23A&oe=69B86A1C">
+</div>
+
+<div class="content">
+    <h1>Feliz Dia dos Namorados ❤️</h1> 
+    <button onclick="showMessage()">Clique aqui 💌</button>
+
+    <div class="hidden-text" id="loveText">
+    
+    <p>
+        Você foi a melhor coisa que aconteceu na minha vida em todo esse tempo que eu tenho em terra, voce é a Pessoa que torna a vida mais colorida, tolerável e feliz amor.
+    </p>
+    <p>eu sou muito feliz por te ter na minha vida, nunca mude esse seu jeitinho único e especial que você tem, nunca perca o seu brilho, por que você é o Sol, Meu Amor.</p>
+    <p>Eu Te amo mais do que tudo nesse mundo! ❤️</p>
+
+    <!-- Polaroid -->
+    <div class="polaroid-reveal">
+        <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/631897402_1247849657304487_4216489180610115046_n.png?stp=dst-png_s960x960&_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_ohc=TTCR0yDqN5sQ7kNvwEk7biU&_nc_oc=AdkmE1esiBlSPkZCMCUF_XCLeQnmKwCMLAieL7FZszwPybm6PjZGjUOEsq2K9_m427jEK5QJE5rEHQtjzQNYvSYO&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gFMBoRB7hKDL4qvVcKnR7SmDSG0bw3WCSnD0E6s_IfmYg&oe=69B86C2F" alt="Nossa foto">
+        <span>eu i vose 💖💕</span>
+    </div>
+
+    <!-- Figurinha -->
+    <div class="sticker">
+    <img src="https://i.pinimg.com/originals/d9/cc/90/d9cc9020e7ebc4ad2a6a8b0b54a0ccd5.gif" alt="Gatinho beijando">
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+function showMessage(){
+    document.getElementById("loveText").classList.toggle("show");
+}
+
+/* Criar vários corações espalhados */
+function createHeart(){
+    let heart = document.createElement("div");
+    heart.classList.add("heart");
+
+    heart.style.top = Math.random() * 100 + "vh";
+    heart.style.left = Math.random() * 100 + "vw";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 4000);
+}
+
+setInterval(createHeart, 500);
+
+
+/* Flores caindo */
+function createFlower(){
+    const flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML = "🌸";
+    flower.style.left = Math.random() * window.innerWidth + "px";
+    flower.style.animationDuration = (3 + Math.random()*5) + "s";
+    document.body.appendChild(flower);
+
+    setTimeout(() => {
+        flower.remove();
+    },8000);
+}
+
+setInterval(createFlower, 600);
+</script>
+
+</body>
+</html>
